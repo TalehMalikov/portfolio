@@ -209,7 +209,7 @@ if (contactForm) {
       } else throw new Error(json.message || 'Submission failed');
     } catch {
       formStatus.className = 'form-status error show';
-      formStatus.textContent = 'Something went wrong. Please email samadmd6020@gmail.com directly.';
+      formStatus.textContent = 'Something went wrong. Please email talehmalikov.dev@gmail.com directly.';
     } finally {
       formSubmitBtn.disabled = false;
     }
@@ -231,6 +231,9 @@ window.addEventListener('load', () => {
     initParticles();
     animateParticles();
     startTypewriter();
+  } else {
+    const el = document.getElementById('typing-text');
+    if (el) el.textContent = TYPING_TEXT;
   }
 });
 

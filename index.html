@@ -71,6 +71,7 @@
 
     <nav class="nav-links-desktop hide-tablet flex gap-6 items-center">
       <a class="text-on-surface-variant hover:text-brand transition-colors duration-200 text-sm rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/60 px-1" href="#experience">Experience</a>
+      <a class="text-on-surface-variant hover:text-brand transition-colors duration-200 text-sm rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/60 px-1" href="#projects">Projects</a>
       <a class="text-on-surface-variant hover:text-brand transition-colors duration-200 text-sm rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/60 px-1" href="#skills">Skills</a>
       <a class="text-on-surface-variant hover:text-brand transition-colors duration-200 text-sm rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/60 px-1" href="#education">Education</a>
       <a class="text-on-surface-variant hover:text-brand transition-colors duration-200 text-sm rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/60 px-1" href="#contact">Contact</a>
@@ -93,6 +94,7 @@
 <!-- Mobile menu -->
 <div class="mobile-menu" id="mobileMenu">
   <a href="#experience" onclick="closeMenu()">Experience</a>
+  <a href="#projects"   onclick="closeMenu()">Projects</a>
   <a href="#skills"     onclick="closeMenu()">Skills</a>
   <a href="#education"  onclick="closeMenu()">Education</a>
   <a href="#contact"    onclick="closeMenu()">Contact</a>
@@ -326,6 +328,7 @@
             <li>Built a 3D avatar interface (<strong>avatar.plopes.org</strong>) that renders electrical muscle stimulation commands as visible body motion, so a system acting on the body can be inspected <strong>without a participant wearing the electrodes</strong></li>
             <li>Mapped language-generated stimulation commands onto <strong>skeletal joint rotations</strong> and validated them against anatomical limits, displaying requested beside applied values so a motion the body could not perform reads as a visible constraint rather than an impossible pose</li>
             <li>Shipped as the lab’s <strong>public interface</strong> for this work, with a manual control mode and a debug mode for stepping through a sequence command by command; extending toward <strong>closed-loop EMS</strong> with biomechanical simulation</li>
+            <li>Contributed the interactive avatar used for the lab’s live demonstration of <strong>Embodied AI</strong> at the <strong>Ars Electronica Festival</strong>, Linz</li>
           </ul>
         </div>
       </div>
@@ -432,189 +435,74 @@
   </div>
 </section>
 
-<!-- PARKED: projects section. The three cards here are the previous template owner's work.
-     Restore and refill with Taleh's own projects as they ship.
-<!__ ── PROJECTS ──────────────────────────────────── __>
+<!-- ── PROJECTS ──────────────────────────────────── -->
 <section id="projects" class="reveal-hidden border-t border-outline-variant">
   <div class="max-w-container mx-auto px-4 sm:px-6 py-14 sm:py-24">
 
-    <div class="flex flex-col md:flex-row justify-between md:items-end mb-8 sm:mb-12 gap-2 md:gap-4">
-      <div>
-        <div class="font-code text-brand text-[11px] uppercase tracking-[0.2em] mb-2">Build Log</div>
-        <h2 class="font-syne text-2xl sm:text-4xl font-bold">Featured Projects</h2>
-      </div>
-      <div class="text-on-surface-variant text-sm max-w-sm text-left md:text-right italic opacity-80">
-        "Distributed systems, real-time backends, and agents that verify."
-      </div>
+    <div class="mb-8 sm:mb-12">
+      <div class="font-code text-brand text-[11px] uppercase tracking-[0.2em] mb-2">Build Log</div>
+      <h2 class="font-syne text-2xl sm:text-4xl font-bold">Featured Projects</h2>
     </div>
 
-    <!__ 3 featured cards __>
-    <div class="font-code text-[10px] uppercase tracking-widest text-on-surface-variant opacity-60 mb-4">AI + Cloud</div>
-    <div class="proj-feat-grid grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+    <div class="flex flex-col gap-6">
 
-      <!__ CloudGuard AI __>
-      <div class="proj-card glass-panel rounded-xl overflow-hidden flex flex-col h-full no-underline" onclick="window.open('projects/cloudguard.html','_blank')" style="cursor:pointer">
-        <div class="proj-visual h-48" style="background:linear-gradient(135deg,#0f172a 0%,#1e293b 100%)"  onclick="window.open('projects/cloudguard.html','_blank')">
-          <svg viewBox="0 0 400 192" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
-            <defs>
-              <linearGradient id="cg-shield" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#4a7fcb"/>
-                <stop offset="100%" stop-color="#003087"/>
-              </linearGradient>
-            </defs>
-            <g opacity="0.08" stroke="#fff" stroke-width="0.5">
-              <line x1="0" y1="32" x2="400" y2="32"/><line x1="0" y1="64" x2="400" y2="64"/>
-              <line x1="0" y1="96" x2="400" y2="96"/><line x1="0" y1="128" x2="400" y2="128"/>
-              <line x1="0" y1="160" x2="400" y2="160"/>
-              <line x1="80" y1="0" x2="80" y2="192"/><line x1="160" y1="0" x2="160" y2="192"/>
-              <line x1="240" y1="0" x2="240" y2="192"/><line x1="320" y1="0" x2="320" y2="192"/>
-            </g>
-            <g opacity="0.4">
-              <circle cx="60"  cy="96" r="4" fill="#60a5fa"/>
-              <circle cx="140" cy="56" r="4" fill="#60a5fa"/>
-              <circle cx="140" cy="136" r="4" fill="#60a5fa"/>
-              <circle cx="260" cy="56" r="4" fill="#60a5fa"/>
-              <circle cx="260" cy="136" r="4" fill="#60a5fa"/>
-              <circle cx="340" cy="96" r="4" fill="#60a5fa"/>
-              <line x1="60" y1="96" x2="140" y2="56"  stroke="#60a5fa" stroke-width="1"/>
-              <line x1="60" y1="96" x2="140" y2="136" stroke="#60a5fa" stroke-width="1"/>
-              <line x1="260" y1="56"  x2="340" y2="96" stroke="#60a5fa" stroke-width="1"/>
-              <line x1="260" y1="136" x2="340" y2="96" stroke="#60a5fa" stroke-width="1"/>
-            </g>
-            <g transform="translate(200,96)">
-              <path d="M0,-40 L34,-24 L34,8 Q34,30 0,44 Q-34,30 -34,8 L-34,-24 Z" fill="url(#cg-shield)" stroke="#fff" stroke-width="1.5" opacity="0.95"/>
-              <path d="M-12,-2 L-4,10 L14,-14" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-            </g>
-            <text x="200" y="182" text-anchor="middle" fill="#fff" opacity="0.35" font-family="ui-monospace,monospace" font-size="8" letter-spacing="3">SECURITY HUB · CLAUDE · ReAct</text>
-          </svg>
-          <div class="proj-visual-overlay bg-gradient-to-br from-primary/5 to-transparent"></div>
-          <div class="preview-overlay"><span class="preview-overlay-text">&#9654; View Project</span></div>
-        </div>
-        <div class="p-5 flex flex-col flex-grow">
-          <div class="flex flex-wrap gap-1.5 mb-3">
-            <span class="font-code text-[9px] font-bold uppercase px-2 py-0.5 rounded" style="background:rgba(0,48,135,0.12);color:#003087">AI / Agentic</span>
-            <span class="font-code text-[9px] font-bold uppercase px-2 py-0.5 rounded" style="background:rgba(0,156,222,0.1);color:#009cde">Cloud Security</span>
-          </div>
-          <div class="proj-name font-syne text-lg font-bold mb-2">CloudGuard AI</div>
-          <p class="text-on-surface-variant text-sm leading-relaxed mb-4 flex-1">Tells you in plain English what's wrong with your AWS account and exactly how to fix it - no security expertise needed. Powered by Claude with agentic ReAct reasoning: looks up the real CVE, pulls the relevant AWS doc, and maps each finding to the compliance standard it violates (CIS, PCI DSS, SOC 2, NIST 800-53, ISO 27001). Every answer is backed by actual references, not guesses.</p>
+      <!-- Wearable Assistant -->
+      <article class="proj-card proj-card-wide glass-panel rounded-xl overflow-hidden">
+        <a href="https://wearable.tmalikov.com" target="_blank" rel="noopener" class="proj-visual proj-photo proj-photo-ui" aria-label="Open Wearable Assistant live site">
+          <img src="assets/img/wearable-assistant.png" width="1200" height="675" loading="lazy" alt="The assistant answering whether a restaurant was booked, with a quote and a citation to the transcript"/>
+          <span class="preview-overlay"><span class="preview-overlay-text">See it answer</span></span>
+        </a>
+        <div class="p-5 flex flex-col">
+          <h3 class="proj-name font-syne text-lg font-bold mb-1">Wearable Assistant</h3>
+          <div class="text-primary text-sm font-semibold mb-3">Ask about your day and see where the answer came from.</div>
+          <p class="text-on-surface-variant text-sm leading-relaxed mb-4">A crash-safe Kafka pipeline turns a wearable's raw stream into transcripts, and a RAG assistant answers questions with citations that are checked before you see them. In evaluation, GPT-5.5 got all 48 answers right (16 questions, 3 runs each).</p>
           <div class="flex flex-wrap gap-1.5 mb-4">
             <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Python</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Claude API</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">sentence-transformers</span>
+            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Kafka</span>
+            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Postgres / pgvector</span>
             <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">RAG</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">AWS Security Hub</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Streamlit</span>
+            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">GPT-5.5</span>
+            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Whisper</span>
+            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Next.js</span>
           </div>
+          <p class="proj-credit">Final project for Generative AI at UChicago, autumn 2026. Runs on a simulated sample day; the public demo shows saved answers.</p>
           <div class="proj-footer">
-            <a href="https://github.com/samadmd786/cloudguard" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="proj-gh-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg> View on GitHub &rarr;</a>
+            <a href="https://wearable.tmalikov.com" target="_blank" rel="noopener" class="proj-gh-link proj-live-link">Live site &rarr;</a>
+            <a href="https://github.com/TalehMalikov/wearable-assistant" target="_blank" rel="noopener" class="proj-gh-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg> GitHub</a>
+            <a href="https://wearable.tmalikov.com/paper" target="_blank" rel="noopener" class="proj-gh-link">Paper</a>
           </div>
         </div>
-      </div>
+      </article>
 
-      <!__ Cheetah.ai __>
-      <div class="proj-card glass-panel rounded-xl overflow-hidden flex flex-col h-full no-underline" onclick="window.open('projects/cheetah.html','_blank')" style="cursor:pointer">
-        <div class="proj-visual h-48" style="background:linear-gradient(135deg,#1e1b4b 0%,#3730a3 100%)"  onclick="window.open('projects/cheetah.html','_blank')">
-          <svg viewBox="0 0 400 192" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
-            <g opacity="0.15" stroke="#fff" stroke-width="1">
-              <line x1="0" y1="24" x2="160" y2="24"/><line x1="0" y1="48" x2="220" y2="48"/>
-              <line x1="0" y1="72" x2="180" y2="72"/><line x1="0" y1="96" x2="240" y2="96"/>
-              <line x1="0" y1="120" x2="200" y2="120"/><line x1="0" y1="144" x2="160" y2="144"/>
-            </g>
-            <g>
-              <circle cx="80"  cy="96" r="14" fill="#003087"/>
-              <circle cx="180" cy="56" r="11" fill="#fff" opacity="0.9"/>
-              <circle cx="180" cy="136" r="11" fill="#fff" opacity="0.9"/>
-              <circle cx="280" cy="96" r="14" fill="#003087"/>
-              <line x1="94" y1="96" x2="170" y2="56"  stroke="#fff" stroke-width="1.5" opacity="0.7"/>
-              <line x1="94" y1="96" x2="170" y2="136" stroke="#fff" stroke-width="1.5" opacity="0.7"/>
-              <line x1="190" y1="56"  x2="266" y2="96" stroke="#fff" stroke-width="1.5" opacity="0.7"/>
-              <line x1="190" y1="136" x2="266" y2="96" stroke="#fff" stroke-width="1.5" opacity="0.7"/>
-              <path d="M305,96 L360,96 M348,84 L360,96 L348,108" stroke="#4a7fcb" stroke-width="3" fill="none" stroke-linecap="round"/>
-            </g>
-            <text x="330" y="170" fill="#fff" opacity="0.9" font-family="'Plus Jakarta Sans',sans-serif" font-weight="800" font-size="22">2.6x</text>
-          </svg>
-          <div class="proj-visual-overlay bg-gradient-to-br from-secondary/5 to-transparent"></div>
-          <div class="preview-overlay"><span class="preview-overlay-text">&#9654; View Project</span></div>
-        </div>
-        <div class="p-5 flex flex-col flex-grow">
-          <div class="flex flex-wrap gap-1.5 mb-3">
-            <span class="font-code text-[9px] font-bold uppercase px-2 py-0.5 rounded" style="background:rgba(21,128,61,0.12);color:#15803d">Hackathon Winner</span>
-          </div>
-          <div class="proj-name font-syne text-lg font-bold mb-1">Cheetah.ai</div>
-          <div class="inline-flex items-center gap-1.5 font-code text-[10px] font-bold text-[#15803d] bg-[rgba(21,128,61,0.1)] px-2.5 py-1 rounded mb-3 w-fit">
-            &#127942; Best Use of Snowflake · Uncommon Hacks 2026
-          </div>
-          <p class="text-on-surface-variant text-sm leading-relaxed mb-4 flex-1">DAG-aware orchestrator pre-warms KV caches between agent calls, reducing pipeline TTFT from 104s to 36s - a 2.6x speedup saving ~68 GPU-seconds per pipeline. Integrated Snowflake for live telemetry and Cortex AI for auto-generated run summaries.</p>
+      <!-- Baku Breeze -->
+      <article class="proj-card proj-card-wide glass-panel rounded-xl overflow-hidden">
+        <a href="https://baku.tmalikov.com" target="_blank" rel="noopener" class="proj-visual proj-photo" aria-label="Open Baku Breeze live site">
+          <img src="assets/img/baku-breeze.jpg" width="1120" height="640" loading="lazy" alt="Government House and the seafront towers in Baku Breeze, on a sunny afternoon"/>
+          <span class="preview-overlay"><span class="preview-overlay-text">Explore Baku</span></span>
+        </a>
+        <div class="p-5 flex flex-col">
+          <h3 class="proj-name font-syne text-lg font-bold mb-1">Baku Breeze</h3>
+          <div class="text-primary text-sm font-semibold mb-3">My home city, rebuilt in the browser.</div>
+          <p class="text-on-surface-variant text-sm leading-relaxed mb-4">I'm a long way from home, so I'm building it: an explorable 3D Baku that opens from a link. Walk the Old City, drive the Boulevard at dusk, or watch the Flame Towers light up at night. The streets come from real map data, and most landmarks are modeled in code.</p>
           <div class="flex flex-wrap gap-1.5 mb-4">
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Python</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Snowflake</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Cortex AI</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">SimHash</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">vllm-mlx</span>
+            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">TypeScript</span>
+            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">three.js</span>
+            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">WebGL</span>
+            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Vite</span>
+            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">OpenStreetMap</span>
           </div>
+          <p class="proj-credit">Map data &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. Streets round Government House from <a href="https://www.driveatbaku.games/" target="_blank" rel="noopener">DriveAtBaku</a> by Fuad Ismayil, used with permission. <a href="https://github.com/TalehMalikov/baku-breeze/blob/main/CREDITS.md" target="_blank" rel="noopener">All credits</a></p>
           <div class="proj-footer">
-            <a href="https://github.com/samadmd786/cheetah.ai" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="proj-gh-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg> View on GitHub &rarr;</a>
+            <a href="https://baku.tmalikov.com" target="_blank" rel="noopener" class="proj-gh-link proj-live-link">Live site &rarr;</a>
+            <a href="https://github.com/TalehMalikov/baku-breeze" target="_blank" rel="noopener" class="proj-gh-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg> GitHub</a>
           </div>
         </div>
-      </div>
-
-      <!__ NucleusCloud __>
-      <div class="proj-card glass-panel rounded-xl overflow-hidden flex flex-col h-full no-underline" onclick="window.open('projects/nucleuscloud.html','_blank')" style="cursor:pointer">
-        <div class="proj-visual h-48" style="background:linear-gradient(135deg,#064e3b 0%,#065f46 100%)" onclick="window.open('projects/nucleuscloud.html','_blank')">
-          <svg viewBox="0 0 400 192" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
-            <g opacity="0.12" stroke="#fff" stroke-width="0.5">
-              <line x1="0" y1="48" x2="400" y2="48"/>
-              <line x1="0" y1="96" x2="400" y2="96"/>
-              <line x1="0" y1="144" x2="400" y2="144"/>
-            </g>
-            <g transform="translate(50,71)">
-              <rect x="0" y="0" width="56" height="56" rx="3" fill="#15803d" opacity="0.85"/>
-              <rect x="0" y="0" width="56" height="12" fill="#10b981"/>
-              <text x="28" y="40" text-anchor="middle" fill="#fff" font-family="ui-monospace,monospace" font-size="10" font-weight="700">S3</text>
-            </g>
-            <path d="M120,99 L158,99" stroke="#fff" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
-            <path d="M150,92 L158,99 L150,106" stroke="#fff" stroke-width="2" fill="none" opacity="0.7" stroke-linecap="round" stroke-linejoin="round"/>
-            <g transform="translate(168,71)">
-              <rect x="0" y="0" width="56" height="56" rx="3" fill="#003087" opacity="0.85"/>
-              <path d="M16,10 L27,10 L38,46 L31,46 L27,36 L20,36 L17,46 L10,46 Z" fill="#fff"/>
-            </g>
-            <path d="M238,99 L276,99" stroke="#fff" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
-            <path d="M268,92 L276,99 L268,106" stroke="#fff" stroke-width="2" fill="none" opacity="0.7" stroke-linecap="round" stroke-linejoin="round"/>
-            <g transform="translate(286,71)">
-              <rect x="0" y="0" width="56" height="56" rx="3" fill="#60a5fa" opacity="0.85"/>
-              <polygon points="28,14 40,34 16,34" fill="#fff"/>
-              <polygon points="28,24 36,38 20,38" fill="#fff" opacity="0.7"/>
-            </g>
-            <path d="M0,168 Q100,155 200,168 T400,168" stroke="#fff" stroke-width="1" fill="none" opacity="0.2"/>
-          </svg>
-          <div class="proj-visual-overlay bg-gradient-to-br from-primary/5 to-transparent"></div>
-          <div class="preview-overlay"><span class="preview-overlay-text">&#9654; View Project</span></div>
-        </div>
-        <div class="p-5 flex flex-col flex-grow">
-          <div class="flex flex-wrap gap-1.5 mb-3">
-            <span class="font-code text-[9px] font-bold uppercase px-2 py-0.5 rounded" style="background:rgba(0,156,222,0.1);color:#009cde">Cloud / AWS</span>
-          </div>
-          <div class="proj-name font-syne text-lg font-bold mb-2">NucleusCloud</div>
-          <p class="text-on-surface-variant text-sm leading-relaxed mb-4 flex-1">Fully event-driven bioinformatics pipeline on AWS - Flask frontend with signed S3 uploads, SQS/SNS workers, Lambda for Glacier hydration, Step Functions for archival, Stripe billing, Globus Auth. Entire stack provisioned via a single CloudFormation template.</p>
-          <div class="flex flex-wrap gap-1.5 mb-4">
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Python</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Flask</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">AWS</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">CloudFormation</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">LocalStack</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Moto</span>
-          </div>
-          <div class="proj-footer">
-            <a href="https://github.com/samadmd786/nucleuscloud" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="proj-gh-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg> View on GitHub &rarr;</a>
-          </div>
-        </div>
-      </div>
+      </article>
 
     </div>
 
   </div>
 </section>
--->
 
 <!-- ── SKILLS ────────────────────────────────────── -->
 <section id="skills" class="reveal-hidden border-t border-outline-variant section-alt">
@@ -972,7 +860,7 @@
             </div>
             <span class="c-arrow material-symbols-outlined ml-auto text-slate-400" style="font-size:18px">&#xe5c8;</span>
           </a>
-          <a href="tel:6148060483" class="c-row flex items-center gap-3.5 p-4 border-b border-outline-variant text-on-surface no-underline">
+          <a href="tel:+13124041873" class="c-row flex items-center gap-3.5 p-4 border-b border-outline-variant text-on-surface no-underline">
             <div class="c-icon w-9 h-9 rounded-lg border border-outline-variant flex items-center justify-center flex-shrink-0">
               <svg viewBox="0 0 24 24" class="w-4 h-4" stroke="#687173" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.3 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6.29 6.29l1.06-1.06a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
             </div>

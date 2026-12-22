@@ -168,6 +168,30 @@ body { background-color: #ffffff; color: #2c2e2f; font-family: 'Inter', sans-ser
 .proj-arrow { transition: transform .2s ease; }
 .proj-small-card:hover .proj-arrow { transform: translateX(4px); }
 
+/* Wide card: photo beside text on desktop, stacked on small screens */
+.proj-card-wide { display: grid; grid-template-columns: 1fr 1fr; cursor: auto; }
+.proj-photo { display: block; min-height: 300px; }
+.proj-photo img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: 30% 50%; transition: transform .5s ease;
+}
+.proj-card:hover .proj-photo img { transform: scale(1.04); }
+/* UI screenshots: show the whole image so no text is cut off */
+.proj-photo-ui { background: #ffffff; box-shadow: inset 0 0 0 1px rgba(0,0,0,0.07); }
+.proj-photo-ui img { object-fit: contain; object-position: center; }
+.proj-photo:focus-visible { outline: 3px solid #009cde; outline-offset: -3px; }
+.proj-photo:focus-visible .preview-overlay { opacity: 1; }
+.proj-credit { font-size: 11px; line-height: 1.5; color: #687173; margin-bottom: 16px; }
+.proj-credit a { color: inherit; text-decoration: underline; }
+.proj-credit a:hover { color: #003087; }
+.proj-card-wide .proj-footer { gap: 24px; }
+.proj-card-wide .proj-gh-link { color: #687173; text-decoration: none; }
+.proj-card-wide .proj-live-link, .proj-card-wide .proj-gh-link:hover { color: #003087; }
+@media (max-width: 767px) {
+  .proj-card-wide { grid-template-columns: 1fr; }
+  .proj-photo { min-height: 0; aspect-ratio: 16 / 9; }
+}
+
 /* proj-link-base — keeps links clickable inside clickable cards */
 .proj-link-base { position: relative; z-index: 2; }
 
