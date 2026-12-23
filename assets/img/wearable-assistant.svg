@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#001f5c"/><stop offset="1" stop-color="#0060b0"/></linearGradient>
+<linearGradient id="w" gradientUnits="userSpaceOnUse" x1="70" y1="0" x2="290" y2="0"><stop offset="0" stop-color="#7fd4f7" stop-opacity=".35"/><stop offset="1" stop-color="#7fd4f7"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#bg)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".06" stroke-width="2"><circle cx="180" cy="180" r="120"/><circle cx="180" cy="180" r="180"/><circle cx="180" cy="180" r="240"/></g>
+<g transform="translate(320 184) scale(.8) translate(-321 -184)">
+<g fill="url(#w)"><rect x="70" y="171" width="6" height="18" rx="3"/><rect x="83" y="144" width="6" height="72" rx="3"/><rect x="96" y="149" width="6" height="62" rx="3"/><rect x="109" y="167" width="6" height="25" rx="3"/><rect x="122" y="168" width="6" height="24" rx="3"/><rect x="135" y="150" width="6" height="59" rx="3"/><rect x="148" y="145" width="6" height="69" rx="3"/><rect x="161" y="170" width="6" height="19" rx="3"/><rect x="174" y="135" width="6" height="91" rx="3"/><rect x="187" y="128" width="6" height="105" rx="3"/><rect x="200" y="155" width="6" height="50" rx="3"/><rect x="213" y="158" width="6" height="45" rx="3"/><rect x="226" y="155" width="6" height="49" rx="3"/><rect x="239" y="170" width="6" height="20" rx="3"/><rect x="252" y="171" width="6" height="19" rx="3"/><rect x="265" y="149" width="6" height="62" rx="3"/><rect x="278" y="134" width="6" height="91" rx="3"/></g>
+<path d="M306 180h30m-10-10 10 10-10 10" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M376 112h176a20 20 0 0 1 20 20v88a20 20 0 0 1-20 20H414l-28 26v-26h-10a20 20 0 0 1-20-20v-88a20 20 0 0 1 20-20z" fill="#fff"/>
+<g fill="#c9d3e3"><rect x="380" y="140" width="164" height="10" rx="5"/><rect x="380" y="163" width="132" height="10" rx="5"/></g>
+<rect x="380" y="190" width="44" height="28" rx="8" fill="#003087"/><text x="402" y="210" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="16" font-weight="700" fill="#fff">[1]</text>
+<path d="m520 204 8 8 16-17" fill="none" stroke="#009cde" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

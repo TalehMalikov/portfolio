@@ -437,35 +437,29 @@
 
 <!-- ── PROJECTS ──────────────────────────────────── -->
 <section id="projects" class="reveal-hidden border-t border-outline-variant">
-  <div class="max-w-container mx-auto px-4 sm:px-6 py-14 sm:py-24">
+  <div class="proj-wrap max-w-container mx-auto px-4 sm:px-6">
 
-    <div class="mb-8 sm:mb-12">
+    <div>
       <div class="font-code text-brand text-[11px] uppercase tracking-[0.2em] mb-2">Build Log</div>
       <h2 class="font-syne text-2xl sm:text-4xl font-bold">Featured Projects</h2>
     </div>
 
-    <div class="flex flex-col gap-6">
+    <div class="proj-tiles">
 
       <!-- Wearable Assistant -->
-      <article class="proj-card proj-card-wide glass-panel rounded-xl overflow-hidden">
-        <a href="https://wearable.tmalikov.com" target="_blank" rel="noopener" class="proj-visual proj-photo proj-photo-ui" aria-label="Open Wearable Assistant live site">
-          <img src="assets/img/wearable-assistant.png" width="1200" height="675" loading="lazy" alt="The assistant answering whether a restaurant was booked, with a quote and a citation to the transcript"/>
-          <span class="preview-overlay"><span class="preview-overlay-text">See it answer</span></span>
+      <article class="proj-card proj-tile glass-panel rounded-xl overflow-hidden">
+        <a href="https://wearable.tmalikov.com" target="_blank" rel="noopener" class="proj-visual proj-photo" aria-label="Open Wearable Assistant live site">
+          <img src="assets/img/wearable-assistant.svg" width="640" height="360" loading="lazy" style="object-position:center" alt="A voice waveform turning into an answer with a citation"/>
         </a>
-        <div class="p-5 flex flex-col">
-          <h3 class="proj-name font-syne text-lg font-bold mb-1">Wearable Assistant</h3>
-          <div class="text-primary text-sm font-semibold mb-3">Ask about your day and see where the answer came from.</div>
-          <p class="text-on-surface-variant text-sm leading-relaxed mb-4">A crash-safe Kafka pipeline turns a wearable's raw stream into transcripts, and a RAG assistant answers questions with citations that are checked before you see them. In evaluation, GPT-5.5 got all 48 answers right (16 questions, 3 runs each).</p>
-          <div class="flex flex-wrap gap-1.5 mb-4">
+        <div class="proj-tile-body">
+          <h3 class="proj-name font-syne text-lg font-bold">Wearable Assistant</h3>
+          <p class="text-on-surface-variant text-sm">Ask about your day and see where the answer came from. A crash-safe Kafka pipeline turns a simulated wearable stream into transcripts; a RAG assistant answers with checked citations.</p>
+          <div class="flex flex-wrap gap-1.5">
             <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Python</span>
             <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Kafka</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Postgres / pgvector</span>
+            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">pgvector</span>
             <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">RAG</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">GPT-5.5</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Whisper</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Next.js</span>
           </div>
-          <p class="proj-credit">Final project for Generative AI at UChicago, autumn 2026. Runs on a simulated sample day; the public demo shows saved answers.</p>
           <div class="proj-footer">
             <a href="https://wearable.tmalikov.com" target="_blank" rel="noopener" class="proj-gh-link proj-live-link">Live site &rarr;</a>
             <a href="https://github.com/TalehMalikov/wearable-assistant" target="_blank" rel="noopener" class="proj-gh-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg> GitHub</a>
@@ -475,54 +469,44 @@
       </article>
 
       <!-- Photo Restoration -->
-      <article class="proj-card proj-card-wide glass-panel rounded-xl overflow-hidden">
+      <article class="proj-card proj-tile glass-panel rounded-xl overflow-hidden">
         <a href="https://restore.tmalikov.com" target="_blank" rel="noopener" class="proj-visual proj-photo" aria-label="Open Photo Restoration live site">
-          <img src="assets/img/photo-restoration.jpg" width="706" height="402" loading="lazy" style="object-position:center" alt="The same 1940 family photo before and after repair: faded and scratched on the left, cleaned up on the right"/>
-          <span class="preview-overlay"><span class="preview-overlay-text">Try it</span></span>
+          <img src="assets/img/photo-restoration.jpg" width="706" height="402" loading="lazy" style="object-position:50% 40%" alt="The same 1940 family photo before and after repair"/>
         </a>
-        <div class="p-5 flex flex-col">
-          <h3 class="proj-name font-syne text-lg font-bold mb-1">Photo Restoration</h3>
-          <div class="text-primary text-sm font-semibold mb-3">A second life for old photos.</div>
-          <p class="text-on-surface-variant text-sm leading-relaxed mb-4">Upload a faded, scratched photo and get a cleaner one back in seconds. Behind the live restorer is a full event-driven system of five services, designed for AWS and running locally in Docker. If a worker crashes mid-photo, another picks up the job and finishes it.</p>
-          <div class="flex flex-wrap gap-1.5 mb-4">
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Python</span>
+        <div class="proj-tile-body">
+          <h3 class="proj-name font-syne text-lg font-bold">Photo Restoration</h3>
+          <p class="text-on-surface-variant text-sm">Upload a faded, scratched photo and get a cleaner one back in seconds. Behind it is an event-driven system of five services, designed for AWS and running locally in Docker.</p>
+          <div class="flex flex-wrap gap-1.5">
             <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">FastAPI</span>
             <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">OpenCV</span>
             <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">AWS</span>
             <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Terraform</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Docker</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Postgres</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Next.js</span>
           </div>
           <div class="proj-footer">
             <a href="https://restore.tmalikov.com" target="_blank" rel="noopener" class="proj-gh-link proj-live-link">Live site &rarr;</a>
             <a href="https://github.com/TalehMalikov/photo-restoration" target="_blank" rel="noopener" class="proj-gh-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg> GitHub</a>
-            <a href="https://restore.tmalikov.com/design" target="_blank" rel="noopener" class="proj-gh-link">System design</a>
+            <a href="https://restore.tmalikov.com/design" target="_blank" rel="noopener" class="proj-gh-link">Design</a>
           </div>
         </div>
       </article>
 
       <!-- Baku Breeze -->
-      <article class="proj-card proj-card-wide glass-panel rounded-xl overflow-hidden">
+      <article class="proj-card proj-tile glass-panel rounded-xl overflow-hidden">
         <a href="https://baku.tmalikov.com" target="_blank" rel="noopener" class="proj-visual proj-photo" aria-label="Open Baku Breeze live site">
-          <img src="assets/img/baku-breeze.jpg" width="1120" height="640" loading="lazy" alt="Government House and the seafront towers in Baku Breeze, on a sunny afternoon"/>
-          <span class="preview-overlay"><span class="preview-overlay-text">Explore Baku</span></span>
+          <img src="assets/img/baku-breeze.jpg" width="1120" height="640" loading="lazy" style="object-position:50% 60%" alt="Government House and the seafront towers in Baku Breeze"/>
         </a>
-        <div class="p-5 flex flex-col">
-          <h3 class="proj-name font-syne text-lg font-bold mb-1">Baku Breeze</h3>
-          <div class="text-primary text-sm font-semibold mb-3">My home city, rebuilt in the browser.</div>
-          <p class="text-on-surface-variant text-sm leading-relaxed mb-4">I'm a long way from home, so I'm building it: an explorable 3D Baku that opens from a link. Walk the Old City, drive the Boulevard at dusk, or watch the Flame Towers light up at night. The streets come from real map data, and most landmarks are modeled in code.</p>
-          <div class="flex flex-wrap gap-1.5 mb-4">
+        <div class="proj-tile-body">
+          <h3 class="proj-name font-syne text-lg font-bold">Baku Breeze</h3>
+          <p class="text-on-surface-variant text-sm">I'm a long way from home, so I'm building it: an explorable 3D Baku. Streets come from OpenStreetMap and Fuad Ismayil's DriveAtBaku; most landmarks are modeled in code.</p>
+          <div class="flex flex-wrap gap-1.5">
             <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">TypeScript</span>
             <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">three.js</span>
             <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">WebGL</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">Vite</span>
-            <span class="font-code text-[10px] px-2 py-0.5 rounded border border-outline-variant bg-surface-variant/30 text-on-surface-variant">OpenStreetMap</span>
           </div>
-          <p class="proj-credit">Map data &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. Streets round Government House from <a href="https://www.driveatbaku.games/" target="_blank" rel="noopener">DriveAtBaku</a> by Fuad Ismayil, used with permission. <a href="https://github.com/TalehMalikov/baku-breeze/blob/main/CREDITS.md" target="_blank" rel="noopener">All credits</a></p>
           <div class="proj-footer">
             <a href="https://baku.tmalikov.com" target="_blank" rel="noopener" class="proj-gh-link proj-live-link">Live site &rarr;</a>
             <a href="https://github.com/TalehMalikov/baku-breeze" target="_blank" rel="noopener" class="proj-gh-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg> GitHub</a>
+            <a href="https://github.com/TalehMalikov/baku-breeze/blob/main/CREDITS.md" target="_blank" rel="noopener" class="proj-gh-link">Credits</a>
           </div>
         </div>
       </article>

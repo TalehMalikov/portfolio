@@ -112,10 +112,23 @@ const TYPING_TEXT =
 function startTypewriter() {
   const el = document.getElementById('typing-text');
   if (!el) return;
+  // Untyped text stays in place, hidden, so the page below never shifts.
+  const typed  = document.createTextNode('');
+  const rest   = document.createElement('span');
+  const cursor = el.parentElement.querySelector('.cursor-blink');
+  rest.style.visibility = 'hidden';
+  rest.textContent = TYPING_TEXT;
+  el.append(typed, rest);
+  if (cursor) {
+    cursor.style.cssText = 'display:inline;border-left:8px solid #009cde;margin-right:-8px';
+    el.insertBefore(cursor, rest);
+  }
   let i = 0;
   function type() {
     if (i < TYPING_TEXT.length) {
-      el.textContent += TYPING_TEXT.charAt(i++);
+      i++;
+      typed.data       = TYPING_TEXT.slice(0, i);
+      rest.textContent = TYPING_TEXT.slice(i);
       setTimeout(type, 24);
     }
   }
